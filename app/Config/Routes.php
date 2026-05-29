@@ -36,3 +36,10 @@ $routes->get('/admin/antrian', 'admin\Antrian::index');
 $routes->get('/admin/antrian/panggil/(:num)', 'admin\Antrian::panggil/$1');
 $routes->get('/admin/antrian/selesai/(:num)', 'admin\Antrian::selesai/$1');
 $routes->get('admin/antrian/hapus/(:num)', 'admin\Antrian::hapus/$1');
+
+$routes->get('api/layanan', 'Api\Layanan::index');
+
+$routes->get('api/antrian', 'Api\Antrian::index');
+$routes->post('api/antrian', 'Api\Antrian::create');
+
+$routes->get('soap', 'SoapService::index');

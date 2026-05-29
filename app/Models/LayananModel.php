@@ -12,5 +12,5 @@ class LayananModel extends Model
     protected $allowedFields = [
         'nama_layanan',
         'deskripsi'
-    ];
+    ];   
 }
